@@ -1,0 +1,6 @@
+{
+  "name": "중학생 계열 탐색 검사",
+  "description": "10개의 간단한 질문을 통해 자신의 흥미와 적성에 맞는 직업 계열을 알아보는 온라인 검사입니다.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
